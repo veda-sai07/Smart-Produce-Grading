@@ -1291,8 +1291,7 @@ st.header(
 )
 
 
-records = get_grading_records()
-
+records = get_grading_records().drop(columns=["Phone"])
 
 if not records.empty:
 
